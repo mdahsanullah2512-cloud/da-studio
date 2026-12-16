@@ -73,6 +73,11 @@ video{width:100%;border-radius:14px;background:#000;aspect-ratio:16/9}
 .faq summary{font-weight:800;cursor:pointer}
 footer{border-top:1px solid rgba(245,196,81,.35);padding:30px 0 40px;color:var(--dim)}
 footer .owner{text-align:right;color:var(--text);font-weight:800}
+.ticker{overflow:hidden;background:linear-gradient(90deg,#06382c,#0a5c44,#06382c);border-top:1px solid rgba(245,196,81,.55);border-bottom:1px solid rgba(245,196,81,.55);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.ticker-track{display:flex;width:max-content;animation:tickerMove 26s linear infinite;will-change:transform}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{white-space:nowrap;padding:7px 0;font-weight:900;font-size:16px;color:#ffe9a8;text-shadow:0 1px 0 #8a5a00,0 2px 0 rgba(0,0,0,.55),0 3px 6px rgba(0,0,0,.6);letter-spacing:.2px}
+@keyframes tickerMove{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:560px){.dev{text-align:center;justify-content:center}.nav nav{margin-left:0}}
 </style>
 </head>
@@ -83,7 +88,9 @@ footer .owner{text-align:right;color:var(--text);font-weight:800}
     <a href="#apps">অ্যাপসমূহ</a><a href="#haji">হাজী কম্পিউটার</a><a href="#developer">ডেভেলপার</a>
     <a href="#services">সেবা</a><a href="#contact">যোগাযোগ</a>
   </nav>
-</div></header>
+</div>
+<div class="ticker" aria-label="যোগাযোগের ঠিকানা"><div class="ticker-track"><span>📞 যোগাযোগ করুন: হাজী কম্পিউটার এন্ড পেপার হাউজ, ভোলা পলিটেকনিক ইনস্টিটিউট সংলগ্ন, বোরহানউদ্দিন, ভোলা &nbsp;•&nbsp; মোবাইল / হোয়াটসঅ্যাপ: 01724-242512 &nbsp;•&nbsp; DA Studio — Developer Ahsan &nbsp;•&nbsp; প্রতিষ্ঠানের নামে ডায়রি, স্কুল খাতা, কলম, ইসলামিক নাশিদ ও গান, নির্বাচনী প্রার্থীর গান, সকল প্রকার প্রচার ও বিজ্ঞাপন স্বল্প খরচে &nbsp;•&nbsp; বিস্তারিত জানতে হোয়াটসঅ্যাপে নক দিন &nbsp;✦&nbsp; </span><span>📞 যোগাযোগ করুন: হাজী কম্পিউটার এন্ড পেপার হাউজ, ভোলা পলিটেকনিক ইনস্টিটিউট সংলগ্ন, বোরহানউদ্দিন, ভোলা &nbsp;•&nbsp; মোবাইল / হোয়াটসঅ্যাপ: 01724-242512 &nbsp;•&nbsp; DA Studio — Developer Ahsan &nbsp;•&nbsp; প্রতিষ্ঠানের নামে ডায়রি, স্কুল খাতা, কলম, ইসলামিক নাশিদ ও গান, নির্বাচনী প্রার্থীর গান, সকল প্রকার প্রচার ও বিজ্ঞাপন স্বল্প খরচে &nbsp;•&nbsp; বিস্তারিত জানতে হোয়াটসঅ্যাপে নক দিন &nbsp;✦&nbsp; </span></div></div>
+</header>
 
 <div class="wrap hero">
   <span class="badge">Developer Ahsan Studio • Bangladesh</span>
